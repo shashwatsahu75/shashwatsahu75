@@ -1,0 +1,106 @@
+{
+  "username": "shashwatsahu75",
+  "name": "SHASHWAT",
+  "role": "AI/ML & Software Development Enthusiast",
+  "location": "SRM University AP · India",
+  "about": [
+    {
+      "message": "Student Placement Committee Member @ SRM AP · fetal ECG research",
+      "date": "today"
+    },
+    {
+      "message": "building VarshaPurvanumanAI & RailSamanvayAI (SIH 2026)",
+      "date": "this week"
+    },
+    {
+      "message": "AI & ML Intern @ TheSmartBridge — shipped OptiCrop on Render",
+      "date": "Jul 2026"
+    },
+    {
+      "message": "Spring 2026 Semester Abroad @ UTM Malaysia (Int'l LOR)",
+      "date": "Mar 2026"
+    },
+    {
+      "message": "Power BI Data Analyst Intern @ Microsoft Elevate / AICTE",
+      "date": "Feb 2026"
+    },
+    {
+      "message": "init: B.Tech CSE @ SRM University, Andhra Pradesh (2024–2028)",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "TensorFlow", "icon": "siTensorflow" },
+    { "name": "Scikit-learn", "icon": "siScikitlearn" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Flask", "icon": "siFlask" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "projects": [
+    {
+      "name": "VarshaPurvanumanAI",
+      "url": "https://github.com/ggthedeveloper/VarshaPurvanumanAI",
+      "description": "SIH26080 AI/ML rainfall post-processing and spatial downscaling platform.",
+      "language": "Python",
+      "tags": ["PyTorch", "FastAPI", "React"]
+    },
+    {
+      "name": "RailSamanvayAI",
+      "url": "https://github.com/ggthedeveloper/RailSamanvayAI",
+      "description": "SIH26027 railway maintenance block scheduling and conflict optimizer.",
+      "language": "TypeScript",
+      "tags": ["Scikit-learn", "React", "Tailwind"]
+    },
+    {
+      "name": "OptiCrop",
+      "url": "https://github.com/shashwatsahu75/OptiCrop",
+      "description": "ML crop recommendation web app using soil nutrients and climate data.",
+      "language": "Python",
+      "tags": ["Flask", "Scikit-learn", "Render"]
+    },
+    {
+      "name": "Library-management-system",
+      "url": "https://github.com/shashwatsahu75/Library-management-system",
+      "description": "Modular C++ OOP library system for records, transactions, and fines.",
+      "language": "C++",
+      "tags": ["OOP", "File I/O", "DBMS"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@shashwatsahu75",
+      "url": "https://github.com/shashwatsahu75",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Shashwat Sahu",
+      "url": "https://www.linkedin.com/in/shashwat-sahu-511846320/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "myportfolio",
+      "url": "https://shashwatsahu75.github.io/myportfolio",
+      "icon": "portfolio"
+    },
+    {
+      "label": "Email",
+      "handle": "sahushashwat75",
+      "url": "mailto:sahushashwat75@gmail.com",
+      "icon": "siGmail"
+    }
+  ]
+}
