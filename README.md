@@ -1,125 +1,136 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Shashwat%20Sahu&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Code%20%7C%20Learn%20%7C%20Build%20%7C%20Repeat&descAlignY=58&descSize=17" width="100%" alt="Shashwat Sahu - Animated profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081A2F,45:123B5D,100:00A6C7&height=230&section=header&text=SHASHWAT%20SAHU&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20ML%20%20%E2%80%A2%20%20SOFTWARE%20DEVELOPMENT%20%20%E2%80%A2%20%20PROBLEM%20SOLVING&descAlignY=57&descSize=14" width="100%" alt="Shashwat Sahu profile banner"/>
 
-<a href="https://github.com/shashwatsahu75">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=460&lines=Computer+Science+Engineering+Student;AI%2FML+%26+Software+Development+Enthusiast;Building+projects+that+solve+real+problems;Always+learning.+Always+building." alt="Typing animation"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=42D6E8&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate+%40+SRM+AP;AI%2FML+%26+Full-Stack+Development+Enthusiast;UTM+Semester+Exchange+Alumnus;Building+technology+for+real-world+problems" alt="Profile introduction"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shashwatsahu75&style=flat-square&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/shashwatsahu75" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-shashwatsahu75-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/shashwatsahu75" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:sahushashwat75@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+<a href="https://github.com/shashwatsahu75"><img src="https://komarev.com/ghpvc/?username=shashwatsahu75&style=for-the-badge&color=087E9B&label=PROFILE+VIEWS" alt="Profile views"/></a>
+<a href="https://github.com/shashwatsahu75?tab=followers"><img src="https://img.shields.io/github/followers/shashwatsahu75?style=for-the-badge&logo=github&color=172B4D&label=FOLLOWERS" alt="GitHub followers"/></a>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/shashwat-sahu-511846320/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sahushashwat75@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/shashwatsahu75"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-- 🎓 Pursuing a **B.Tech in Computer Science and Engineering** at **SRM University, Andhra Pradesh** (2024–2028).
-- 🌏 Selected for a semester exchange at **Universiti Teknologi Malaysia (UTM)**, Faculty of Computing, in Spring 2026.
-- 🤖 Completed an **AI & ML Internship at TheSmartBridge**, where I developed and deployed a crop recommendation application.
-- 📊 Completed a **Microsoft Power BI Data Analyst Internship** through Microsoft Elevate–AICTE.
-- 🏆 **Solo finalist at a national-level hackathon at IIT Roorkee**.
-- 🔍 Interested in Machine Learning, AI applications, software development, and data analytics.
-- 🌱 Currently strengthening my foundations in **Data Structures & Algorithms, core Computer Science, and Machine Learning**.
+I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at **SRM University, Andhra Pradesh** (2024–2028), interested in building practical solutions using AI/ML and software engineering.
+
+- 🎓 B.Tech in Computer Science and Engineering at SRM University, AP.
+- 🌏 Completed the **Spring 2026 Semester Abroad Program** at **Universiti Teknologi Malaysia (UTM), Faculty of Computing**.
+- ✉️ Recipient of an **International Letter of Recommendation from UTM**.
+- 🤖 Former AI & ML Intern at **TheSmartBridge**; developed and deployed OptiCrop.
+- 📊 Former Power BI Data Analyst Intern through **Microsoft Elevate – AICTE**.
+- 🧑‍💼 Student Placement Committee Member at SRM University, AP.
+- 🧩 Interested in Machine Learning, AI applications, full-stack development and data analytics.
 
 <div align="center">
 
-### `> whoami`
+### `> current_focus`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=7EE787&center=true&vCenter=true&width=440&lines=%24+building%3A+AI-powered+solutions;%24+learning%3A+DSA+%2B+Machine+Learning;%24+mindset%3A+debug+%E2%86%92+learn+%E2%86%92+improve;%24+status%3A+open+to+collaboration" alt="Animated coding terminal text"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1300&color=7EE787&center=true&vCenter=true&width=590&lines=%24+strengthening+Data+Structures+%26+Algorithms;%24+building+AI%2FML-powered+applications;%24+exploring+backend+and+full-stack+development;%24+learning+by+building+and+collaborating" alt="Current focus"/>
 
 </div>
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
-### Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL" />
+**Languages**
+
+<p><img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,mysql" alt="C, C++, Python, Java, JavaScript and MySQL"/></p>
+
+**AI, Machine Learning & Data**
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch and OpenCV"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
 </p>
 
-### AI, Machine Learning & Data
-<p align="left">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat" alt="Generative AI" />
-</p>
+**Web, Backend & Developer Tools**
 
-### Web & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=react,ts,tailwind,html,css,nodejs,express,fastapi,flask,git,github,vscode" alt="Web and developer tools"/></p>
 
-**Core CS:** Object-Oriented Programming (OOP) · Data Structures & Algorithms (DSA) · DBMS · Computer Organization & Architecture (COA)
+**Core Computer Science:** OOP · DSA · DBMS · Operating Systems · Computer Organization & Architecture
+
+---
 
 ## 🚀 Featured Projects
 
+### 🌦️ VarshaPurvanumanAI — Rainfall Prediction Post-Processing
+**SIH 2026 | AI/ML & Full-Stack**
+
+- Worked on an AI/ML-based rainfall prediction post-processing system for problem statement **SIH26080**.
+- Focused on spatial downscaling of precipitation forecasts.
+- Implemented ML workflows and FastAPI services for model inference and backend processing.
+
+`Python` `PyTorch` `FastAPI` `React` `TypeScript` `Tailwind CSS`
+
+### 🚆 RailSamanvayAI — Railway Maintenance Decision Support
+**SIH 2026 | Optimization & Full-Stack**
+
+- Developed decision-support components for railway maintenance block scheduling under **SIH26027**.
+- Designed optimization logic considering asset failure risks, train schedules and crew availability.
+- Worked on conflict-aware maintenance planning.
+
+`Python` `Scikit-learn` `React` `TypeScript` `Tailwind CSS`
+
 ### 🌱 OptiCrop — ML-Based Crop Recommendation
-An end-to-end machine learning web application that recommends suitable crops using soil nutrients and environmental conditions.
+**AI & ML Internship Project | TheSmartBridge**
 
-- Trained and evaluated Decision Tree, Random Forest, SVM, KNN, and XGBoost models.
-- Integrated the selected model into a Flask web application for interactive predictions.
-- Deployed on Render.
+- Developed a web application recommending suitable crops from soil nutrients and environmental conditions.
+- Trained and evaluated Decision Tree, Random Forest, SVM, KNN and XGBoost models.
+- Integrated the selected model into a Flask application and deployed it on Render.
 
-**Tech:** Python · Flask · Scikit-learn · Pandas · NumPy · HTML · CSS
+`Python` `Flask` `Scikit-learn` `Pandas` `NumPy` `HTML` `CSS`
 
-### 👁️ AI-Powered Surveillance Assistant
-A computer-vision application designed to analyze CCTV footage, detect suspicious activity, and generate useful event summaries.
+### 🫀 Non-Invasive Fetal ECG Arrhythmia Classification
+**Ongoing Research Project**
 
-- Implemented motion detection and privacy-preserving face blurring.
-- Integrated Generative AI for event summaries and automated alerts.
+- Working on classifying fetal ECG signals into Normal Rhythm and Arrhythmia.
+- Exploring multiple machine learning and deep learning architectures.
+- Investigating centralized and federated learning approaches.
 
-**Tech:** Python · OpenCV · Computer Vision · Generative AI
+`Python` `Deep Learning` `TensorFlow` `Signal Processing`
 
 ### 📚 Smart Library Management System
-A C++ console application for managing books, student records, issue/return transactions, and fine calculations.
 
-- Applied object-oriented programming and file handling.
-- Added book availability tracking and persistent data storage.
+- Built a C++ application to manage books, student records and issue/return transactions.
+- Applied OOP, file handling and persistent data storage.
 
-**Tech:** C++ · OOP · File Handling
+`C++` `OOP` `File Handling`
 
-## 💼 Experience
+---
 
-- **AI & ML Intern — TheSmartBridge** | June–July 2026  
-  Built and deployed OptiCrop, an ML-based crop recommendation web application.
+## 💼 Experience & Leadership
 
-- **Microsoft Power BI Data Analyst Intern — Microsoft Elevate–AICTE** | February–March 2026  
-  Created an Air Quality Indicator Analysis dashboard, including data cleaning, transformation, visualization, and reporting.
+| Role | Organization | Period |
+|---|---|---|
+| Student Placement Committee Member | SRM University, AP | Current |
+| AI & ML Intern | TheSmartBridge | Jun–Jul 2026 |
+| Power BI Data Analyst Intern | Microsoft Elevate – AICTE | Feb–Mar 2026 |
+| Campus Ambassador | IIT Bombay | Jul–Dec 2025 |
 
-- **Campus Ambassador — IIT Bombay** | July–December 2025  
-  Promoted technical, entrepreneurial, and innovation-focused initiatives and engaged students in programs and competitions.
+**Internship highlights**
+- Built and deployed OptiCrop during the AI & ML internship.
+- Created an Air Quality Indicator Analysis dashboard, covering data cleaning, transformation and visualization, during the Power BI internship.
+- Supported student outreach for technical, entrepreneurial and innovation-focused initiatives as an IIT Bombay Campus Ambassador.
 
-## 🏆 Achievements
+## 🏆 Achievements & Recognition
 
-- Solo finalist at a **national-level hackathon at IIT Roorkee**.
-- Selected for the **Spring 2026 semester exchange program at Universiti Teknologi Malaysia (UTM)**.
-- Member of the Athletics Club at SRM University, Andhra Pradesh.
+- 🥇 **Solo Finalist** — National-level Hackathon at IIT Roorkee.
+- 🏅 **Finalist** — SIH 2026 Internal Round, SRM University, AP.
+- 🌏 Selected for the **Spring 2026 Semester Abroad Program** at UTM, Malaysia.
+- ✉️ Received an **International Letter of Recommendation** from UTM.
+- 🏃 Member of the Athletics Club, SRM University, AP.
 
 ## 📜 Certifications
 
@@ -130,58 +141,44 @@ A C++ console application for managing books, student records, issue/return tran
 - Machine Learning — Infosys
 - Generative AI — Microsoft & LinkedIn
 
-## 📈 GitHub Overview
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shashwatsahu75&show_icons=true&hide_border=true&theme=radical" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashwatsahu75&layout=compact&hide_border=true&theme=radical" height="150" alt="Top Languages" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shashwatsahu75&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashwatsahu75&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shashwatsahu75&hide_border=true&theme=radical" height="150" alt="GitHub Streak" />
-</p>
+<br/><br/>
 
-<!-- Note: GitHub Trophies service is currently unavailable upstream. Uncomment when active:
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shashwatsahu75&theme=algolia&no-frame=true&no-bg=true&row=1&column=4" alt="GitHub Trophies" />
-</p>
--->
+<img width="62%" src="https://streak-stats.demolab.com?user=shashwatsahu75&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
-<details>
-<summary><b>🐍 Enable GitHub Contribution Snake</b></summary>
+## 🐍 Contribution Graph
 
-<br/>
+<div align="center">
 
-To enable the contribution snake animation on your profile:
-1. Ensure the workflow file exists at `.github/workflows/snake.yml`.
-2. Go to your repository's **Actions** tab and enable workflows.
-3. Once the workflow generates the `output` branch, display the animation by embedding:
-   ```markdown
-   <p align="center">
-     <img src="https://raw.githubusercontent.com/shashwatsahu75/shashwatsahu75/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%" />
-   </p>
-   ```
+<img src="https://raw.githubusercontent.com/shashwatsahu75/shashwatsahu75/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%"/>
 
-</details>
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in learning, collaborating on meaningful projects, and connecting with people working in software development, AI/ML, and data analytics.
-
-- 📧 **Email:** [sahushashwat75@gmail.com](mailto:sahushashwat75@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/shashwatsahu75](https://www.linkedin.com/in/shashwatsahu75)
-- 🐙 **GitHub:** [github.com/shashwatsahu75](https://github.com/shashwatsahu75)
+I'm open to connecting with fellow developers, learning from new experiences and collaborating on meaningful projects in AI/ML and software development.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Animated footer banner"/>
+<a href="https://www.linkedin.com/in/shashwat-sahu-511846320/"><img src="https://img.shields.io/badge/LinkedIn-Shashwat%20Sahu-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="mailto:sahushashwat75@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail" alt="Email"/></a>
 
-*“Learning by building, improving with every iteration.”*
+<br/><br/>
+
+*“Stay curious. Build with purpose. Improve every day.”*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6C7,50:123B5D,100:081A2F&height=125&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
