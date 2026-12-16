@@ -1,28 +1,37 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<!-- PROFILE BANNER -->
+<!-- PROFILE BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667788,50:4F91A8,100:55C4D6&height=220&section=header&text=SHASHWAT%20SAHU&fontSize=58&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%" alt="Shashwat Sahu profile banner"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667788,50:4F91A8,100:55C4D6&height=220&section=header&text=SHASHWAT%20SAHU&fontSize=58&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:667788,50:4F91A8,100:55C4D6\&height=220\&section=header\&text=SHASHWAT%20SAHU\&fontSize=58\&fontColor=FFFFFF\&fontAlignY=40\&animation=fadeIn)" width="100%" alt="Shashwat Sahu"/>
+<!-- TYPING INTRODUCTION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;AI%2FML+%26+Software+Development+Enthusiast;Semester+Exchange+Alumnus+at+UTM%2C+Malaysia;Building+Real-World+Projects;Always+Learning.+Always+Building." alt="Typing introduction"/>
 
-\<!-- TYPING INTRODUCTION -->
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;AI%2FML+%26+Software+Development+Enthusiast;Semester+Exchange+Student+at+UTM%2C+Malaysia;Building+Real-World+Projects;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Undergraduate;AI%2FML+%26+Software+Development+Enthusiast;Semester+Exchange+Student+at+UTM%2C+Malaysia;Building+Real-World+Projects;Always+Learning.+Always+Building)." alt="Typing Animation"/>
+<img src="https://komarev.com/ghpvc/?username=shashwatsahu75&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://github.com/shashwatsahu75?tab=followers">
+  <img src="https://img.shields.io/github/followers/shashwatsahu75?style=for-the-badge&logo=github&color=181717&label=FOLLOWERS" alt="GitHub followers"/>
+</a>
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=shashwatsahu75&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=shashwatsahu75\&style=for-the-badge\&color=0e75b6\&label=PROFILE+VIEWS)" alt="Profile Views"/> \<a href="[https://github.com/shashwatsahu75?tab=followers](https://github.com/shashwatsahu75?tab=followers)"> \<img src="[https://img.shields.io/github/followers/shashwatsahu75?style=for-the-badge&logo=github&color=181717&label=FOLLOWERS](https://img.shields.io/github/followers/shashwatsahu75?style=for-the-badge\&logo=github\&color=181717\&label=FOLLOWERS)" alt="Followers"/> \</a>
+<a href="https://github.com/shashwatsahu75">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/shashwat-sahu-511846320/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:sahushashwat75@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-\<br/>\<br/>
-
-\<a href="[https://github.com/shashwatsahu75](https://github.com/shashwatsahu75)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="[https://www.linkedin.com/in/shashwat-sahu-511846320/](https://www.linkedin.com/in/shashwat-sahu-511846320/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="mailto\:sahushashwat75\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
-
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at **SRM University, Andhra Pradesh**, passionate about technology, problem-solving and building practical software solutions.
+Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at **SRM University, Andhra Pradesh**, interested in building practical software and AI-powered solutions.
 
 - 🎓 Pursuing B.Tech in Computer Science and Engineering (2024–2028).
 - 🌏 Selected for the Spring 2026 Semester Abroad Program at **Universiti Teknologi Malaysia (UTM)**, Faculty of Computing.
@@ -33,35 +42,42 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 - 🏅 Former Campus Ambassador at IIT Bombay.
 - 💡 Interested in Artificial Intelligence, Machine Learning, Software Development and Data Analytics.
 
-\<div align="center">
+<div align="center">
 
 ### `> CURRENT FOCUS`
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1300&color=7EE787&center=true&vCenter=true&width=590&lines=%24+Strengthening+Data+Structures+%26+Algorithms;%24+Building+AI%2FML-powered+applications;%24+Exploring+Software+Development;%24+Learning+by+Building+and+Collaborating](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=14\&pause=1300\&color=7EE787\&center=true\&vCenter=true\&width=590\&lines=%24+Strengthening+Data+Structures+%26+Algorithms;%24+Building+AI%2FML-powered+applications;%24+Exploring+Software+Development;%24+Learning+by+Building+and+Collaborating)" alt="Current Focus"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1300&color=7EE787&center=true&vCenter=true&width=590&lines=%24+Strengthening+Data+Structures+%26+Algorithms;%24+Building+AI%2FML-powered+applications;%24+Exploring+Software+Development;%24+Learning+by+Building+and+Collaborating" alt="Current focus"/>
 
-\</div>
+</div>
 
 ## 🛠️ Tech Stack
 
 **Programming Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,mysql](https://skillicons.dev/icons?i=c,cpp,python,java,js,mysql)" alt="Programming Languages"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,mysql" alt="C, C++, Python, Java, JavaScript and MySQL"/>
+</p>
 
 **AI, Machine Learning & Data Science**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,opencv](https://skillicons.dev/icons?i=python,opencv)" alt="AI and ML"/> \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/> \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" alt="TensorFlow"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,opencv" alt="Python and OpenCV"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+</p>
 
 **Web Development & Tools**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask,git,github,vscode](https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask,git,github,vscode)" alt="Web Development and Tools"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask,git,github,vscode" alt="HTML, CSS, React, Node.js, Express, Flask, Git, GitHub and VS Code"/>
+</p>
 
 **Core Computer Science**
 
-`OOP` · `DSA` · `DBMS` · `Operating Systems` · `Computer Organization & Architecture`
+`Object-Oriented Programming` · `Data Structures & Algorithms` · `DBMS` · `Operating Systems` · `Computer Organization & Architecture`
 
 ---
 
@@ -73,7 +89,7 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 
 - Worked on an AI/ML-based rainfall prediction post-processing system.
 - Focused on spatial downscaling of precipitation forecasts.
-- Worked with ML workflows and FastAPI-based backend services.
+- Worked with machine learning workflows and backend services.
 
 **Technologies:** Python · PyTorch · FastAPI · React · TypeScript · Tailwind CSS
 
@@ -82,7 +98,7 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 **SIH 2026 | Optimization & Full-Stack Development**
 
 - Worked on a decision-support solution for railway maintenance block scheduling.
-- Explored optimization considering asset failure risks, train schedules and crew availability.
+- Explored optimization involving asset failure risks, train schedules and crew availability.
 - Worked on conflict-aware maintenance planning.
 
 **Technologies:** Python · Scikit-learn · React · TypeScript · Tailwind CSS
@@ -91,7 +107,7 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 
 **Internship Project | TheSmartBridge**
 
-- Developed a machine learning application recommending suitable crops using soil nutrients and environmental conditions.
+- Developed a machine learning application that recommends suitable crops using soil nutrients and environmental conditions.
 - Trained and evaluated Decision Tree, Random Forest, SVM, KNN and XGBoost models.
 - Integrated the selected model into a Flask web application.
 - Deployed the application on Render.
@@ -112,7 +128,7 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 
 - Developed a C++ application to manage books, student records and issue/return transactions.
 - Applied object-oriented programming and file handling.
-- Implemented book availability tracking and persistent storage.
+- Implemented book availability tracking and persistent data storage.
 
 **Technologies:** C++ · OOP · File Handling
 
@@ -120,12 +136,12 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 
 ## 💼 Experience & Leadership
 
-| Position                           | Organization              | Period       |
-| ---------------------------------- | ------------------------- | ------------ |
-| Student Placement Committee Member | SRM University, AP        | Current      |
-| AI & ML Intern                     | TheSmartBridge            | Jun–Jul 2026 |
-| Power BI Data Analyst Intern       | Microsoft Elevate – AICTE | Feb–Mar 2026 |
-| Campus Ambassador                  | IIT Bombay                | Jul–Dec 2025 |
+| Position | Organization | Period |
+|---|---|---|
+| Student Placement Committee Member | SRM University, AP | Current |
+| AI & ML Intern | TheSmartBridge | Jun–Jul 2026 |
+| Power BI Data Analyst Intern | Microsoft Elevate – AICTE | Feb–Mar 2026 |
+| Campus Ambassador | IIT Bombay | Jul–Dec 2025 |
 
 ### Internship Highlights
 
@@ -135,8 +151,8 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 
 ## 🏆 Achievements & Recognition
 
-- 🥇 Solo Finalist at a national-level hackathon at IIT Roorkee.
-- 🏅 SIH 2026 Internal Round Finalist at SRM University, AP.
+- 🥇 Solo finalist at a national-level hackathon at IIT Roorkee.
+- 🏅 SIH 2026 internal-round finalist at SRM University, AP.
 - 🌏 Selected for the Spring 2026 Semester Abroad Program at UTM, Malaysia.
 - ✉️ Received an International Letter of Recommendation from UTM.
 - 🏃 Member of the Athletics Club at SRM University, AP.
@@ -154,25 +170,26 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=shashwatsahu75&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=shashwatsahu75\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=tokyonight)" alt="GitHub Statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shashwatsahu75&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shashwatsahu75&layout=compact&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=shashwatsahu75\&layout=compact\&hide_border=true\&theme=tokyonight)" alt="Top Languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashwatsahu75&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="65%" src="[https://streak-stats.demolab.com?user=shashwatsahu75&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shashwatsahu75\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=shashwatsahu75&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-\</div>
+</div>
 
 ## 🐍 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/shashwatsahu75/shashwatsahu75/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/shashwatsahu75/shashwatsahu75/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" width="100%"/>
+<!-- This image appears after the contribution-snake GitHub Actions workflow is configured. -->
+<img src="https://raw.githubusercontent.com/shashwatsahu75/shashwatsahu75/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%"/>
 
-\</div>
+</div>
 
 ---
 
@@ -180,18 +197,22 @@ Hi! I'm **Shashwat Sahu**, a Computer Science and Engineering undergraduate at *
 
 I'm always interested in connecting with developers, exploring new technologies and collaborating on meaningful projects in AI/ML and Software Development.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/shashwatsahu75](https://github.com/shashwatsahu75)"> \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github)"/> \</a>
+<a href="https://github.com/shashwatsahu75">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github" alt="Explore my GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/shashwat-sahu-511846320/">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/>
+</a>
+<a href="mailto:sahushashwat75@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail" alt="Email me"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/shashwat-sahu-511846320/](https://www.linkedin.com/in/shashwat-sahu-511846320/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/> \</a>
-
-\<a href="mailto\:sahushashwat75\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail)"/> \</a>
-
-\<br/>\<br/>
+<br/><br/>
 
 *“Stay curious. Build with purpose. Improve every day.”*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:55C4D6,50:4F91A8,100:667788&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:55C4D6,50:4F91A8,100:667788\&height=130\&section=footer)" width="100%" alt="Profile Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:55C4D6,50:4F91A8,100:667788&height=130&section=footer" width="100%" alt="Profile footer"/>
 
-\</div>
+</div>
