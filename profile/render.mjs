@@ -243,34 +243,36 @@ async function wrapSvg({ width, height, theme, css, content, fontBuffers, textFo
 
 async function loadPortraitGrid() {
   const { data } = await sharp(avatarPath)
-    .resize(40, 40, { fit: "cover", position: "attention" })
+    .resize(40, 40, { fit: "cover", position: "centre" })
     .removeAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });
 
+  const lumas = [];
+  for (let i = 0; i < 1600; i++) {
+    const r = data[i * 3];
+    const g = data[i * 3 + 1];
+    const b = data[i * 3 + 2];
+    const luma = 0.299 * r + 0.587 * g + 0.114 * b;
+    const sat = Math.max(r, g, b) - Math.min(r, g, b);
+    const isPlainBg = luma > 205 && sat < 22;
+    lumas.push({ luma, isPlainBg });
+  }
+
+  const fgLumas = lumas.filter((p) => !p.isPlainBg).map((p) => p.luma).sort((a, b) => a - b);
+  const lo = fgLumas[Math.floor(fgLumas.length * 0.05)] ?? 20;
+  const hi = fgLumas[Math.floor(fgLumas.length * 0.95)] ?? 215;
+  const span = Math.max(40, hi - lo);
+
   const grid = [];
   for (let row = 0; row < 40; row++) {
     for (let col = 0; col < 40; col++) {
-      const idx = (row * 40 + col) * 3;
-      const r = data[idx];
-      const g = data[idx + 1];
-      const b = data[idx + 2];
-      const luma = 0.299 * r + 0.587 * g + 0.114 * b;
-
-      // Suppress the warm orange/white wall lettering outside the subject silhouette
-      const dx = (col - 19.5) / 14.5;
-      const dy = (row - 23.0) / 19.5;
-      const dist = Math.sqrt(dx * dx + dy * dy);
-      const isWarmWall = r - b > 36 && luma > 130 && row < 29 && (col < 10 || col > 27 || row < 6);
-      const isBrightWallLetter = luma > 195 && row < 24 && (col < 11 || col > 26);
-
-      if (isWarmWall || isBrightWallLetter || (dist > 1.28 && luma > 125)) {
+      const p = lumas[row * 40 + col];
+      if (p.isPlainBg) {
         grid.push({ row, col, level: 0 });
         continue;
       }
-
-      // Map darkness (hair/glasses/blazer) -> higher accent intensity, shirt/skin -> softer shades
-      const darkness = Math.max(0, Math.min(1, (220 - luma) / 195));
+      const darkness = Math.max(0, Math.min(1, (hi - p.luma) / span));
       const level = Math.min(6, Math.max(1, Math.round(darkness * 5) + 1));
       grid.push({ row, col, level });
     }
