@@ -471,6 +471,7 @@
 <rect class="cal-sq" style="animation-delay:1.12s" x="868" y="86" width="12.5" height="12.5" rx="3" fill="#F7C6BF"/>
 <rect x="868" y="102" width="12.5" height="12.5" rx="3" fill="#F1E2DD"/>
 <rect class="cal-sq" style="animation-delay:1.12s" x="868" y="102" width="12.5" height="12.5" rx="3" fill="#F7C6BF"/>
+<rect x="868" y="118" width="12.5" height="12.5" rx="3" fill="#F1E2DD"/>
     <text x="36" y="230" font-size="12.5" class="muted">Every active square builds the year; highlighted blocks mark the longest streak.</text>
     <rect x="918" y="84" width="326" height="54" rx="10" fill="#F6EAE0" stroke="#EAD3CC"/>
     <text x="934" y="106" font-size="12.5" class="muted">Total Contributions</text>
